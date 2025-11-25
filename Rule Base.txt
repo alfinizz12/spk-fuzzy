@@ -1,0 +1,37 @@
+Rule Base (Aturan Fuzzy)
+IF Kelembaban_Tanah Rendah AND Suhu_Udara Panas AND Curah_Hujan Rendah THEN Durasi_Irigasi Panjang
+(Tanah sangat kering, suhu panas, dan hujan sedikit, irigasi perlu lebih lama)
+
+IF Kelembaban_Tanah Rendah AND Suhu_Udara Panas AND Curah_Hujan Sedang THEN Durasi_Irigasi Panjang
+(Tanah kering, suhu panas, hujan sedang, irigasi perlu panjang)
+
+IF Kelembaban_Tanah Rendah AND Suhu_Udara Normal AND Curah_Hujan Rendah THEN Durasi_Irigasi Panjang
+(Tanah kering, suhu normal, hujan sedikit, irigasi panjang diperlukan)
+
+IF Kelembaban_Tanah Rendah AND Suhu_Udara Normal AND Curah_Hujan Sedang THEN Durasi_Irigasi Normal
+(Tanah kering, suhu normal, hujan sedang, irigasi normal)
+
+IF Kelembaban_Tanah Sedang AND Suhu_Udara Panas AND Curah_Hujan Rendah THEN Durasi_Irigasi Panjang
+(Kelembaban tanah sedang, suhu panas, hujan sedikit, irigasi perlu panjang)
+
+IF Kelembaban_Tanah Sedang AND Suhu_Udara Panas AND Curah_Hujan Sedang THEN Durasi_Irigasi Normal
+(Kelembaban tanah sedang, suhu panas, hujan sedang, irigasi normal)
+
+IF Kelembaban_Tanah Sedang AND Suhu_Udara Normal AND Curah_Hujan Sedang THEN Durasi_Irigasi Normal
+(Kelembaban tanah sedang, suhu normal, hujan sedang, irigasi normal)
+
+IF Kelembaban_Tanah Tinggi AND Suhu_Udara Panas AND Curah_Hujan Rendah THEN Durasi_Irigasi Normal
+(Tanah cukup lembab, suhu panas, hujan sedikit, irigasi normal)
+
+IF Kelembaban_Tanah Tinggi AND Suhu_Udara Normal AND Curah_Hujan Sedang THEN Durasi_Irigasi Pendek
+(Tanah lembab, suhu normal, hujan sedang, irigasi singkat sudah cukup)
+
+IF Kelembaban_Tanah Tinggi AND Suhu_Udara Dingin AND Curah_Hujan Tinggi THEN Durasi_Irigasi Pendek
+(Tanah lembab, suhu dingin, hujan banyak, irigasi hampir tidak diperlukan)
+
+IF Kelembaban_Tanah Tinggi AND Suhu_Udara Normal AND Curah_Hujan Tinggi THEN Durasi_Irigasi Pendek
+(Tanah lembab, suhu normal, hujan banyak, irigasi pendek cukup)
+
+IF Kelembaban_Tanah Tinggi AND Suhu_Udara Panas AND Curah_Hujan Tinggi THEN Durasi_Irigasi Pendek
+(Tanah lembab, suhu panas, hujan tinggi, irigasi tidak terlalu lama)
+
